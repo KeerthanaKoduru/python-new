@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Student Management System</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="{{ url_for('index') }}">Home</a> |
+    <a href="{{ url_for('add_student') }}">Add Student</a> |
+    <a href="{{ url_for('max_marks') }}">Max Marks</a> |
+    <a href="{{ url_for('min_marks') }}">Min Marks</a>
+  </nav>
+
+  <hr>
+
+  <!-- Main Content -->
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Student App. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

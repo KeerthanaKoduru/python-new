@@ -1,0 +1,23 @@
+<!DOCTYPE html> 
+
+<html> 
+
+<head> 
+
+    <title>Dashboard</title> 
+
+</head> 
+
+<body> 
+
+<h1>Welcome {{ user.username }}</h1> 
+
+<p>This is the user dashboard.</p> 
+
+<a href="{% url 'admin_page' %}">Admin Page</a> |  
+
+<a href="{% url 'logout' %}?next=/accounts/login/">Logout</a> 
+
+</body> 
+
+</html> 

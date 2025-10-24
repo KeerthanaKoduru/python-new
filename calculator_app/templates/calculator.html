@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+    <h2>Simple Calculator</h2>
+    <form method="post">
+        {% csrf_token %}
+        <input type="text" name="num1" placeholder="First number" value="{{ num1 }}"><br><br>
+        <input type="text" name="num2" placeholder="Second number" value="{{ num2 }}"><br><br>
+
+        <select name="operation">
+            <option value="add" {% if operation == "add" %}selected{% endif %}>Add</option>
+            <option value="subtract" {% if operation == "subtract" %}selected{% endif %}>Subtract</option>
+            <option value="multiply" {% if operation == "multiply" %}selected{% endif %}>Multiply</option>
+            <option value="divide" {% if operation == "divide" %}selected{% endif %}>Divide</option>
+        </select><br><br>
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if result is not None %}
+        <h3>Result: {{ result }}</h3>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5-Day Forecast</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/">Weather</a> | <a href="/forecast?city={{ city }}">Forecast</a>
+    </nav>
+
+    <h1>5-Day Forecast for {{ city }}</h1>
+    {% if forecast_data %}
+        <ul>
+            {% for day in forecast_data %}
+                <li>
+                    <strong>{{ day.date }}</strong><br>
+                    Min Temp: {{ day.min_temp }}°C | Max Temp: {{ day.max_temp }}°C<br>
+                    Description: {{ day.description }}<br>
+                    <img src="http://openweathermap.org/img/wn/{{ day.icon }}@2x.png" alt="Weather Icon">
+                </li>
+            {% endfor %}
+        </ul>
+    {% elif error %}
+        <p>{{ error }}</p>
+    {% endif %}
+</body>
+</html>

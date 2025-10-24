@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ title }}</h2>
+{% if students %}
+<table border="1" cellpadding="8">
+  <tr>
+    <th>ID</th><th>Name</th><th>Marks</th>
+  </tr>
+  {% for s in students %}
+  <tr>
+    <td>{{ s.id }}</td>
+    <td>{{ s.name }}</td>
+    <td>{{ s.marks }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>No students found.</p>
+{% endif %}
+{% endblock %}

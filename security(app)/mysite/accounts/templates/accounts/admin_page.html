@@ -1,0 +1,23 @@
+<!DOCTYPE html> 
+
+<html> 
+
+<head> 
+
+    <title>Admin Page</title> 
+
+</head> 
+
+<body> 
+
+<h1>Admin Dashboard</h1> 
+
+<p>Only Admin users can see this page.</p> 
+
+<a href="{% url 'dashboard' %}">Back to Dashboard</a> |  
+
+<a href="{% url 'logout' %}?next=/accounts/login/">Logout</a> 
+
+</body> 
+
+</html> 

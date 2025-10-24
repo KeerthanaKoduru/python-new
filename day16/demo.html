@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Student Grading Dashboard</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 500px;
+        margin: auto;
+        box-shadow: 0 2px 8px #ccc;
+      }
+      h2 {
+        text-align: center;
+      }
+      label {
+        display: block;
+        margin-top: 10px;
+      }
+      input[type="text"],
+      input[type="number"] {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      button {
+        padding: 8px 16px;
+        margin: 5px 0;
+        border: none;
+        border-radius: 4px;
+        background: #007bff;
+        color: #fff;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #0056b3;
+      }
+      .list,
+      .filtered,
+      .top-scorers {
+        margin-top: 20px;
+      }
+      .section-title {
+        font-weight: bold;
+        margin-top: 15px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Student Grading Dashboard</h2>
+      <label for="studentName">Student Name:</label>
+      <input
+        type="text"
+        id="studentName"
+        maxlength="30"
+        placeholder="Enter student name"
+      />
+      <label for="studentScore">Student Score (0-100):</label>
+      <input
+        type="number"
+        id="studentScore"
+        min="0"
+        max="100"
+        placeholder="Enter score"
+      />
+      <button onclick="addStudent()">Add Student</button>
+      <button onclick="showTopScorers()">Show Top Scorers</button>
+      <div class="list">
+        <div class="section-title">All Students:</div>
+        <ul id="studentList"></ul>
+      </div>
+      <div class="filtered">
+        <div class="section-title">Filtered List (Score &gt; 80):</div>
+        <ul id="filteredList"></ul>
+      </div>
+      <div class="top-scorers" style="display: none">
+        <div class="section-title">Top Scorers (Grade A or B):</div>
+        <ul id="topScorersList"></ul>
+      </div>
+    </div>
+    <script src="demo1.js"></script>
+  </body>
+</html>

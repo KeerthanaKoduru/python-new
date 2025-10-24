@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+h1 {
+    text-align: center;
+}
+
+.weather-info, .forecast-info {
+    text-align: center;
+}
+
+.weather-info img, .forecast-info img {
+    width: 50px;
+}
